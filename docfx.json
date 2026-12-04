@@ -1,0 +1,67 @@
+{
+  "metadata": [],
+  "build": {
+    "content": [
+      {
+        "files": [
+          "**/*.{md,yml}"
+        ],
+        "exclude": [
+          "_pdf/**",
+          "template/**"
+        ]
+      }
+    ],
+    "resource": [
+      {
+        "files": [
+          "assets/**"
+        ]
+      }
+    ],
+    "globalMetadata": {
+      "_appTitle": "ENCY Tuner 3 User Manual",
+      "_appLogoPath": "assets/branding/application.ico",
+      "_appFaviconPath": "assets/branding/application.ico",
+      "_appFooter": "ENCY Tuner 3 User Manual",
+      "_enableSearch": true,
+      "_lang": "en"
+    },
+    "fileMetadata": {
+      "_noindex": {
+        "10.md": true,
+        "20.md": true,
+        "30.md": true,
+        "31.md": true,
+        "33.md": true,
+        "34.md": true,
+        "32.md": true,
+        "35.md": true,
+        "40.md": true,
+        "110.md": true,
+        "70.md": true,
+        "80.md": true,
+        "81.md": true,
+        "130.md": true,
+        "90.md": true,
+        "100.md": true,
+        "140.md": true,
+        "150.md": true,
+        "170.md": true,
+        "180.md": true,
+        "190.md": true,
+        "181.md": true,
+        "182.md": true
+      }
+    },
+    "postProcessors": [
+      "ExtractSearchIndex"
+    ],
+    "template": [
+      "statictoc",
+      "template/custom"
+    ],
+    "dest": "out/html",
+    "markdownEngineName": "markdig"
+  }
+}
