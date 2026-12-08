@@ -1,0 +1,67 @@
+pdf: true
+items:
+  - name: "Introduction"
+    href: 10.md
+    items:
+      - name: "System requirements"
+        href: 1001.md
+      - name: "Technical support"
+        href: 1002.md
+  - name: "Brief and to the point"
+    href: 12.md
+    items:
+      - name: "Recommendations for quickly learning the system"
+        href: 13.md
+      - name: "What's new in ENCY Tuner 3"
+        href: 11.md
+#  - name: "Introduction to ENCY Tuner"
+#    href: 10.md
+#  - name: "System's main window"
+#    href: 20.md
+#    items:
+#      - name: "Main panel"
+#        href: 30.md
+#        items:
+#          - name: "NC Code Editor Panel"
+#            href: 31.md
+#            items:
+#              - name: "Panel for working NC Code Editor"
+#                href: 33.md
+#              - name: "Explorer panel (NC file management panel)"
+#                href: 34.md
+#          - name: "Project Setup Panel"
+#            href: 32.md
+#            items:
+#              - name: "Panel for working Project Setup"
+#                href: 35.md
+#      - name: "Simulation Panel"
+#        href: 40.md
+#      - name: "File control panel"
+#        href: 110.md
+#      - name: "Multi-Project Panel"
+#        href: 70.md
+#      - name: "System and user setting"
+#        href: 80.md
+#        items:
+#          - name: "Utilities button"
+#            href: 81.md
+#      - name: "View control toolbar"
+#        href: 130.md
+#      - name: "Selection filter toolbar"
+#        href: 90.md
+#      - name: "Visibility control toolbar"
+#        href: 100.md
+#      - name: "View Cube"
+#        href: 140.md
+#      - name: "Process indicator"
+#        href: 150.md
+#      - name: "Application events notifications"
+#        href: 170.md
+#      - name: "Coordinate system control panel"
+#        href: 180.md
+#      - name: "Application toolbar"
+#        href: 190.md
+#  - name: "List of interpreters"
+#    href: 181.md
+#  - name: "Option to open software by parameters"
+#    href: 182.md
