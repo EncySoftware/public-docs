@@ -1,0 +1,26 @@
+﻿- name: CAM Agent
+  href: index.md
+- name: Getting started
+  href: getting-started.md
+- name: Features
+  href: features.md
+- name: Workflows and commands
+  href: workflows.md
+- name: AI providers and CAM GPT
+  href: providers.md
+- name: Setup sheets, tools and setups
+  href: setup-and-tools.md
+- name: Programs
+  href: programs.md
+- name: Settings
+  href: settings.md
+- name: Privacy
+  href: privacy.md
+- name: Administration
+  href: administration.md
+- name: Agent tools
+  href: mcp-tools.md
+- name: FAQ
+  href: faq.md
+- name: External references
+  href: references.md
