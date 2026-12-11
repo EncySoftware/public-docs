@@ -1,0 +1,17 @@
+# <a id="CAMAPI_ModelFormerLatheTypes_TLatheShapeFinishDirection"></a> Enum TLatheShapeFinishDirection
+
+Namespace: [CAMAPI.ModelFormerLatheTypes](CAMAPI.ModelFormerLatheTypes.md)  
+Assembly: CAMAPI.ModelFormerLatheTypes.dll  
+
+```csharp
+public enum TLatheShapeFinishDirection
+```
+
+## Fields
+
+`tsfdBackward = 1` 
+
+`tsfdBidirectional = 2` 
+
+`tsfdForward = 0` 
+

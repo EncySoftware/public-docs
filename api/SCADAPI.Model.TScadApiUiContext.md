@@ -1,0 +1,40 @@
+# <a id="SCADAPI_Model_TScadApiUiContext"></a> Struct TScadApiUiContext
+
+Namespace: [SCADAPI.Model](SCADAPI.Model.md)  
+Assembly: SCADAPI.Model.dll  
+
+```csharp
+public struct TScadApiUiContext
+```
+
+#### Inherited Members
+
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object?\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object?, object?\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object?, object?\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode)
+
+## Fields
+
+### <a id="SCADAPI_Model_TScadApiUiContext_DrawingId"></a> DrawingId
+
+```csharp
+public long DrawingId
+```
+
+#### Field Value
+
+ [long](https://learn.microsoft.com/dotnet/api/system.int64)
+
+### <a id="SCADAPI_Model_TScadApiUiContext_PlaneId"></a> PlaneId
+
+```csharp
+public long PlaneId
+```
+
+#### Field Value
+
+ [long](https://learn.microsoft.com/dotnet/api/system.int64)
+
